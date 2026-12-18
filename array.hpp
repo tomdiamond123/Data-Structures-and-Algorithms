@@ -9,6 +9,9 @@ class array {
     public:
         int length;
 
+        T* begin() { return a; }
+        T* end()   { return a + length; }
+
         array(int len) { // constructor
             length = len;
             a = new T[length];
